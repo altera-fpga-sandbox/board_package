@@ -1,0 +1,815 @@
+set_global_assignment -name TOP_LEVEL_ENTITY top
+set_global_assignment -name VERILOG_FILE top.v
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 26.3
+set_global_assignment -name LAST_QUARTUS_VERSION "26.3.0 Pro Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 100
+set_global_assignment -name DEVICE A5ED065BB32AE4S
+set_global_assignment -name FAMILY "Agilex 5"
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 256
+set_global_assignment -name GENERATE_COMPRESSED_SOF ON
+set_global_assignment -name AUTO_RESTART_CONFIGURATION OFF
+set_global_assignment -name STRATIXV_CONFIGURATION_SCHEME "AVST X8"
+set_global_assignment -name ON_CHIP_BITSTREAM_DECOMPRESSION OFF
+set_global_assignment -name USE_CONF_DONE SDM_IO12
+set_global_assignment -name USE_HPS_COLD_RESET SDM_IO7
+set_global_assignment -name DEVICE_INITIALIZATION_CLOCK OSC_CLK_1_125MHZ
+#set_global_assignment -name PWRMGT_VOLTAGE_OUTPUT_FORMAT "LINEAR FORMAT"
+#set_global_assignment -name PWRMGT_LINEAR_FORMAT_N "-12"
+set_global_assignment -name POWER_APPLY_THERMAL_MARGIN ADDITIONAL
+set_location_assignment PIN_BR112 -to fpga_core_resetn
+set_location_assignment PIN_D8    -to hvio6c_pllrefclk1
+set_location_assignment PIN_A23   -to hvio6d_pllrefclk1
+set_location_assignment PIN_BF111 -to syspll_hvio_1a
+set_location_assignment PIN_BK109 -to syspll_hvio_1c
+set_location_assignment PIN_BF75  -to ptp_sample_clk_250m_p
+set_location_assignment PIN_BM71  -to tod_master_clk_125m_p
+set_location_assignment PIN_BU118 -to sys_clock_i2c_scl
+set_location_assignment PIN_BR118 -to sys_clock_i2c_sda
+set_location_assignment PIN_CA118 -to fpga_3v3_scl
+set_location_assignment PIN_BW118 -to fpga_3v3_sda
+set_location_assignment PIN_BK19  -to mipi_3v3_cam_scl
+set_location_assignment PIN_CF9   -to mipi_3v3_cam_sda
+set_location_assignment PIN_BM19  -to sfp_3v3_scl
+set_location_assignment PIN_BU19  -to sfp_3v3_sda
+set_location_assignment PIN_F18   -to fmc_scl
+set_location_assignment PIN_F15   -to fmc_sda
+set_location_assignment PIN_CJ2   -to rs232b_ad0
+set_location_assignment PIN_CK4   -to rs232b_ad1
+set_location_assignment PIN_BK31 -to remote_fpga_user_pb[0]
+set_location_assignment PIN_BP22 -to remote_fpga_user_pb[1]
+set_location_assignment PIN_BK28 -to remote_fpga_user_pb[2]
+set_location_assignment PIN_BR22 -to remote_fpga_user_pb[3]
+set_location_assignment PIN_CH12 -to remote_fpga_user_sw[0]
+set_location_assignment PIN_BU22 -to remote_fpga_user_sw[1]
+set_location_assignment PIN_BW19 -to remote_fpga_user_sw[2]
+set_location_assignment PIN_BH28 -to remote_fpga_user_sw[3]
+set_location_assignment PIN_CD134 -to max_fpga_spare[0]
+set_location_assignment PIN_CD135 -to max_fpga_spare[1]
+set_location_assignment PIN_CG134 -to max_fpga_spare[2]
+set_location_assignment PIN_CH132 -to max_fpga_spare[3]
+set_location_assignment PIN_CF132 -to max_fpga_spare[4]
+set_location_assignment PIN_CF128 -to max_fpga_spare[5]
+set_location_assignment PIN_CK134 -to max_fpga_spare[6]
+set_location_assignment PIN_CH128 -to max_fpga_spare[7]
+set_location_assignment PIN_BU28 -to fpga_user_io[0]
+set_location_assignment PIN_BP31 -to fpga_user_io[1]
+set_location_assignment PIN_BR28 -to fpga_user_io[2]
+set_location_assignment PIN_BR31 -to fpga_user_io[3]
+set_location_assignment PIN_BU31 -to fpga_user_io[4]
+set_location_assignment PIN_BM28 -to fpga_user_io[5]
+set_location_assignment PIN_BF21 -to fpga_user_io[6]
+set_location_assignment PIN_BM31 -to fpga_user_io[7]
+set_location_assignment PIN_BM59 -to fpga_user_led[0]
+set_location_assignment PIN_BH59 -to fpga_user_led[1]
+set_location_assignment PIN_BH62 -to fpga_user_led[2]
+set_location_assignment PIN_BK59 -to fpga_user_led[3]
+set_location_assignment PIN_BE93 -to hsio_io[0]
+set_location_assignment PIN_BE79 -to hsio_io[1]
+set_location_assignment PIN_BF83 -to hsio_io[2]
+set_location_assignment PIN_BE83 -to hsio_io[3]
+set_location_assignment PIN_BF32 -to sfp1_3v3_prsntn
+set_location_assignment PIN_BE25 -to sfp1_3v3_tx_fault
+set_location_assignment PIN_BE29 -to sfp1_3v3_rx_los
+set_location_assignment PIN_BE21 -to sfp1_3v3_rs0
+set_location_assignment PIN_BE43 -to sfp1_3v3_rs1
+set_location_assignment PIN_BF40 -to sfp1_3v3_tx_dis
+set_location_assignment PIN_BK22 -to sfp2_3v3_prsntn
+set_location_assignment PIN_BH19 -to sfp2_3v3_tx_fault
+set_location_assignment PIN_BF16 -to sfp2_3v3_rx_los
+set_location_assignment PIN_BF36 -to sfp2_3v3_rs0
+set_location_assignment PIN_BF29 -to sfp2_3v3_rs1
+set_location_assignment PIN_BF25 -to sfp2_3v3_tx_dis
+set_location_assignment PIN_BR19 -to sfp1_link_act_ledn
+set_location_assignment PIN_CK2 -to sfp2_link_act_ledn
+set_location_assignment PIN_BK109 -to qsfp_3v3_int_l
+set_location_assignment PIN_BF115 -to qsfp1_3v3_modprs_l
+set_location_assignment PIN_BH109 -to qsfp1_3v3_seln
+set_location_assignment PIN_BE115 -to qsfp1_3v3_reset_l
+set_location_assignment PIN_BF107 -to qsfp1_3v3_lpmode
+set_location_assignment PIN_BR109 -to qsfp2_3v3_modprs_l
+set_location_assignment PIN_BU109 -to qsfp2_3v3_seln
+set_location_assignment PIN_BF104 -to qsfp2_3v3_reset_l
+set_location_assignment PIN_BE107 -to qsfp2_3v3_lpmode
+set_location_assignment PIN_CK128 -to qsfp1_3v3_link_act_ledn
+set_location_assignment PIN_CL125 -to qsfp2_3v3_link_act_ledn
+set_location_assignment PIN_AB117 -to ddr4_comp_refclk_p
+set_location_assignment PIN_AK111 -to ddr4_comp_rzq
+set_location_assignment PIN_H108  -to ddr4_comp_ck_p
+set_location_assignment PIN_F108  -to ddr4_comp_ck_n
+set_location_assignment PIN_T114  -to ddr4_comp_a[0]
+set_location_assignment PIN_P114  -to ddr4_comp_a[1]
+set_location_assignment PIN_V117  -to ddr4_comp_a[2]
+set_location_assignment PIN_T117  -to ddr4_comp_a[3]
+set_location_assignment PIN_M114  -to ddr4_comp_a[4]
+set_location_assignment PIN_K114  -to ddr4_comp_a[5]
+set_location_assignment PIN_V108  -to ddr4_comp_a[6]
+set_location_assignment PIN_T108  -to ddr4_comp_a[7]
+set_location_assignment PIN_T105  -to ddr4_comp_a[8]
+set_location_assignment PIN_P105  -to ddr4_comp_a[9]
+set_location_assignment PIN_M105  -to ddr4_comp_a[10]
+set_location_assignment PIN_K105  -to ddr4_comp_a[11]
+set_location_assignment PIN_AG111 -to ddr4_comp_a[12]
+set_location_assignment PIN_Y114  -to ddr4_comp_a[13]
+set_location_assignment PIN_AB114 -to ddr4_comp_a[14]
+set_location_assignment PIN_AK107 -to ddr4_comp_a[15]
+set_location_assignment PIN_AK104 -to ddr4_comp_a[16]
+set_location_assignment PIN_M117  -to ddr4_comp_act_n
+set_location_assignment PIN_AB108 -to ddr4_comp_ba[0]
+set_location_assignment PIN_Y105  -to ddr4_comp_ba[1]
+set_location_assignment PIN_AB105 -to ddr4_comp_bg[0]
+set_location_assignment PIN_F117  -to ddr4_comp_bg[1]
+set_location_assignment PIN_F105  -to ddr4_comp_cke
+set_location_assignment PIN_K117  -to ddr4_comp_cs_n
+set_location_assignment PIN_F114  -to ddr4_comp_odt
+set_location_assignment PIN_H117  -to ddr4_comp_reset_n
+set_location_assignment PIN_K108  -to ddr4_comp_par
+set_location_assignment PIN_Y108  -to ddr4_comp_alert_n
+set_location_assignment PIN_B122  -to ddr4_comp_dqs_p[0]
+set_location_assignment PIN_AG90  -to ddr4_comp_dqs_p[1]
+set_location_assignment PIN_K95   -to ddr4_comp_dqs_p[2]
+set_location_assignment PIN_F95   -to ddr4_comp_dqs_p[3]
+set_location_assignment PIN_A101  -to ddr4_comp_dqs_p[4]
+set_location_assignment PIN_A125  -to ddr4_comp_dqs_n[0]
+set_location_assignment PIN_AG93  -to ddr4_comp_dqs_n[1]
+set_location_assignment PIN_M95   -to ddr4_comp_dqs_n[2]
+set_location_assignment PIN_D95   -to ddr4_comp_dqs_n[3]
+set_location_assignment PIN_B101  -to ddr4_comp_dqs_n[4]
+set_location_assignment PIN_B119  -to ddr4_comp_dbi_n[0]
+set_location_assignment PIN_AC90  -to ddr4_comp_dbi_n[1]
+set_location_assignment PIN_V87   -to ddr4_comp_dbi_n[2]
+set_location_assignment PIN_H87   -to ddr4_comp_dbi_n[3]
+set_location_assignment PIN_B97   -to ddr4_comp_dbi_n[4]
+set_location_assignment PIN_B128  -to ddr4_comp_dq[0]
+set_location_assignment PIN_B116  -to ddr4_comp_dq[1]
+set_location_assignment PIN_A128  -to ddr4_comp_dq[2]
+set_location_assignment PIN_A116  -to ddr4_comp_dq[3]
+set_location_assignment PIN_A130  -to ddr4_comp_dq[4]
+set_location_assignment PIN_B113  -to ddr4_comp_dq[5]
+set_location_assignment PIN_B130  -to ddr4_comp_dq[6]
+set_location_assignment PIN_A113  -to ddr4_comp_dq[7]
+set_location_assignment PIN_AC100 -to ddr4_comp_dq[8]
+set_location_assignment PIN_Y84   -to ddr4_comp_dq[9]
+set_location_assignment PIN_Y95   -to ddr4_comp_dq[10]
+set_location_assignment PIN_AC96  -to ddr4_comp_dq[11]
+set_location_assignment PIN_AG100 -to ddr4_comp_dq[12]
+set_location_assignment PIN_Y87   -to ddr4_comp_dq[13]
+set_location_assignment PIN_Y98   -to ddr4_comp_dq[14]
+set_location_assignment PIN_AG104 -to ddr4_comp_dq[15]
+set_location_assignment PIN_T98   -to ddr4_comp_dq[16]
+set_location_assignment PIN_M84   -to ddr4_comp_dq[17]
+set_location_assignment PIN_P95   -to ddr4_comp_dq[18]
+set_location_assignment PIN_T84   -to ddr4_comp_dq[19]
+set_location_assignment PIN_V98   -to ddr4_comp_dq[20]
+set_location_assignment PIN_P84   -to ddr4_comp_dq[21]
+set_location_assignment PIN_T95   -to ddr4_comp_dq[22]
+set_location_assignment PIN_K84   -to ddr4_comp_dq[23]
+set_location_assignment PIN_K98   -to ddr4_comp_dq[24]
+set_location_assignment PIN_K87   -to ddr4_comp_dq[25]
+set_location_assignment PIN_H98   -to ddr4_comp_dq[26]
+set_location_assignment PIN_M87   -to ddr4_comp_dq[27]
+set_location_assignment PIN_M98   -to ddr4_comp_dq[28]
+set_location_assignment PIN_D84   -to ddr4_comp_dq[29]
+set_location_assignment PIN_F98   -to ddr4_comp_dq[30]
+set_location_assignment PIN_F84   -to ddr4_comp_dq[31]
+set_location_assignment PIN_B106  -to ddr4_comp_dq[32]
+set_location_assignment PIN_A91   -to ddr4_comp_dq[33]
+set_location_assignment PIN_A106  -to ddr4_comp_dq[34]
+set_location_assignment PIN_A94   -to ddr4_comp_dq[35]
+set_location_assignment PIN_A110  -to ddr4_comp_dq[36]
+set_location_assignment PIN_B91   -to ddr4_comp_dq[37]
+set_location_assignment PIN_B103  -to ddr4_comp_dq[38]
+set_location_assignment PIN_B88   -to ddr4_comp_dq[39]
+set_location_assignment PIN_W135  -to hps_gpio[0]
+set_location_assignment PIN_U135  -to hps_gpio[1]
+set_location_assignment PIN_W134  -to hps_gpio[2]
+set_location_assignment PIN_AK115 -to hps_gpio[3]
+set_location_assignment PIN_U134  -to hps_gpio[4]
+set_location_assignment PIN_AL120 -to hps_gpio[5]
+set_location_assignment PIN_R134  -to hps_gpio[6]
+set_location_assignment PIN_AG115 -to hps_gpio[7]
+set_location_assignment PIN_N135  -to hps_gpio[8]
+set_location_assignment PIN_AK120 -to hps_gpio[9]
+set_location_assignment PIN_N134  -to hps_gpio[10]
+set_location_assignment PIN_T132  -to hps_gpio[11]
+set_location_assignment PIN_P132  -to hps_gpio[12]
+set_location_assignment PIN_L135  -to hps_gpio[13]
+set_location_assignment PIN_J135  -to hps_gpio[14]
+set_location_assignment PIN_AD135 -to hps_gpio[15]
+set_location_assignment PIN_M132  -to hps_gpio[16]
+set_location_assignment PIN_AD134 -to hps_gpio[17]
+set_location_assignment PIN_K132  -to hps_gpio[18]
+set_location_assignment PIN_AG129 -to hps_gpio[19]
+set_location_assignment PIN_J134  -to hps_gpio[20]
+set_location_assignment PIN_AG120 -to hps_gpio[21]
+set_location_assignment PIN_G134  -to hps_gpio[22]
+set_location_assignment PIN_G135  -to hps_gpio[23]
+set_location_assignment PIN_E135  -to hps_gpio[24]
+set_location_assignment PIN_F132  -to hps_gpio[25]
+set_location_assignment PIN_D132  -to hps_gpio[26]
+set_location_assignment PIN_AG123 -to hps_gpio[27]
+set_location_assignment PIN_B134  -to hps_gpio[28]
+set_location_assignment PIN_AA135 -to hps_gpio[29]
+set_location_assignment PIN_V127  -to hps_gpio[30]
+set_location_assignment PIN_AB132 -to hps_gpio[31]
+set_location_assignment PIN_T127  -to hps_gpio[32]
+set_location_assignment PIN_Y132  -to hps_gpio[33]
+set_location_assignment PIN_T124  -to hps_gpio[34]
+set_location_assignment PIN_P124  -to hps_gpio[35]
+set_location_assignment PIN_M127  -to hps_gpio[36]
+set_location_assignment PIN_K127  -to hps_gpio[37]
+set_location_assignment PIN_M124  -to hps_gpio[38]
+set_location_assignment PIN_AB127 -to hps_gpio[39]
+set_location_assignment PIN_K124  -to hps_gpio[40]
+set_location_assignment PIN_Y127  -to hps_gpio[41]
+set_location_assignment PIN_H127  -to hps_gpio[42]
+set_location_assignment PIN_AB124 -to hps_gpio[43]
+set_location_assignment PIN_F127  -to hps_gpio[44]
+set_location_assignment PIN_Y124  -to hps_gpio[45]
+set_location_assignment PIN_F124  -to hps_gpio[46]
+set_location_assignment PIN_D124  -to hps_gpio[47]
+set_location_assignment PIN_BR49 -to ddr4_comp1_refclk_p
+set_location_assignment PIN_BR52 -to ddr4_comp1_rzq
+set_location_assignment PIN_CK33 -to ddr4_comp1_ck_p
+set_location_assignment PIN_CL30 -to ddr4_comp1_ck_n
+set_location_assignment PIN_CF52 -to ddr4_comp1_a[0]
+set_location_assignment PIN_CH52 -to ddr4_comp1_a[1]
+set_location_assignment PIN_CC52 -to ddr4_comp1_a[2]
+set_location_assignment PIN_CA52 -to ddr4_comp1_a[3]
+set_location_assignment PIN_CF49 -to ddr4_comp1_a[4]
+set_location_assignment PIN_CH49 -to ddr4_comp1_a[5]
+set_location_assignment PIN_CH41 -to ddr4_comp1_a[6]
+set_location_assignment PIN_CF41 -to ddr4_comp1_a[7]
+set_location_assignment PIN_CC41 -to ddr4_comp1_a[8]
+set_location_assignment PIN_CA41 -to ddr4_comp1_a[9]
+set_location_assignment PIN_CH38 -to ddr4_comp1_a[10]
+set_location_assignment PIN_CF38 -to ddr4_comp1_a[11]
+set_location_assignment PIN_BU52 -to ddr4_comp1_a[12]
+set_location_assignment PIN_BW49 -to ddr4_comp1_a[13]
+set_location_assignment PIN_CA49 -to ddr4_comp1_a[14]
+set_location_assignment PIN_BR41 -to ddr4_comp1_a[15]
+set_location_assignment PIN_BU41 -to ddr4_comp1_a[16]
+set_location_assignment PIN_CL45 -to ddr4_comp1_act_n
+set_location_assignment PIN_BU38 -to ddr4_comp1_ba[0]
+set_location_assignment PIN_CA38 -to ddr4_comp1_ba[1]
+set_location_assignment PIN_BW38 -to ddr4_comp1_bg[0]
+set_location_assignment PIN_CL42 -to ddr4_comp1_bg[1]
+set_location_assignment PIN_CK35 -to ddr4_comp1_cke
+set_location_assignment PIN_CK48 -to ddr4_comp1_cs_n
+set_location_assignment PIN_CK39 -to ddr4_comp1_odt
+set_location_assignment PIN_CK45 -to ddr4_comp1_reset_n
+set_location_assignment PIN_CL26 -to ddr4_comp1_par
+set_location_assignment PIN_BR38 -to ddr4_comp1_alert_n
+set_location_assignment PIN_CK63 -to ddr4_comp1_dqs_p[0]
+set_location_assignment PIN_BK49 -to ddr4_comp1_dqs_p[1]
+set_location_assignment PIN_BE61 -to ddr4_comp1_dqs_p[2]
+set_location_assignment PIN_CK17 -to ddr4_comp1_dqs_p[3]
+set_location_assignment PIN_CF28 -to ddr4_comp1_dqs_p[4]
+set_location_assignment PIN_CL66 -to ddr4_comp1_dqs_n[0]
+set_location_assignment PIN_BM49 -to ddr4_comp1_dqs_n[1]
+set_location_assignment PIN_BE57 -to ddr4_comp1_dqs_n[2]
+set_location_assignment PIN_CL17 -to ddr4_comp1_dqs_n[3]
+set_location_assignment PIN_CC28 -to ddr4_comp1_dqs_n[4]
+set_location_assignment PIN_CL56 -to ddr4_comp1_dbi_n[0]
+set_location_assignment PIN_BP41 -to ddr4_comp1_dbi_n[1]
+set_location_assignment PIN_BF57 -to ddr4_comp1_dbi_n[2]
+set_location_assignment PIN_CL14 -to ddr4_comp1_dbi_n[3]
+set_location_assignment PIN_CC22 -to ddr4_comp1_dbi_n[4]
+set_location_assignment PIN_CK56 -to ddr4_comp1_dq[0]
+set_location_assignment PIN_CL70 -to ddr4_comp1_dq[1]
+set_location_assignment PIN_CK54 -to ddr4_comp1_dq[2]
+set_location_assignment PIN_CK66 -to ddr4_comp1_dq[3]
+set_location_assignment PIN_CL54 -to ddr4_comp1_dq[4]
+set_location_assignment PIN_CL73 -to ddr4_comp1_dq[5]
+set_location_assignment PIN_CL51 -to ddr4_comp1_dq[6]
+set_location_assignment PIN_CK73 -to ddr4_comp1_dq[7]
+set_location_assignment PIN_BK38 -to ddr4_comp1_dq[8]
+set_location_assignment PIN_BP52 -to ddr4_comp1_dq[9]
+set_location_assignment PIN_BM38 -to ddr4_comp1_dq[10]
+set_location_assignment PIN_BM52 -to ddr4_comp1_dq[11]
+set_location_assignment PIN_BH38 -to ddr4_comp1_dq[12]
+set_location_assignment PIN_BH52 -to ddr4_comp1_dq[13]
+set_location_assignment PIN_BH41 -to ddr4_comp1_dq[14]
+set_location_assignment PIN_BH49 -to ddr4_comp1_dq[15]
+set_location_assignment PIN_BF50 -to ddr4_comp1_dq[16]
+set_location_assignment PIN_BF68 -to ddr4_comp1_dq[17]
+set_location_assignment PIN_BE46 -to ddr4_comp1_dq[18]
+set_location_assignment PIN_BE64 -to ddr4_comp1_dq[19]
+set_location_assignment PIN_BF46 -to ddr4_comp1_dq[20]
+set_location_assignment PIN_BE68 -to ddr4_comp1_dq[21]
+set_location_assignment PIN_BE50 -to ddr4_comp1_dq[22]
+set_location_assignment PIN_BF64 -to ddr4_comp1_dq[23]
+set_location_assignment PIN_CK8  -to ddr4_comp1_dq[24]
+set_location_assignment PIN_CK20 -to ddr4_comp1_dq[25]
+set_location_assignment PIN_CL8  -to ddr4_comp1_dq[26]
+set_location_assignment PIN_CL20 -to ddr4_comp1_dq[27]
+set_location_assignment PIN_CL6  -to ddr4_comp1_dq[28]
+set_location_assignment PIN_CL23 -to ddr4_comp1_dq[29]
+set_location_assignment PIN_CK11 -to ddr4_comp1_dq[30]
+set_location_assignment PIN_CK26 -to ddr4_comp1_dq[31]
+set_location_assignment PIN_CF19 -to ddr4_comp1_dq[32]
+set_location_assignment PIN_CH31 -to ddr4_comp1_dq[33]
+set_location_assignment PIN_CH22 -to ddr4_comp1_dq[34]
+set_location_assignment PIN_CF31 -to ddr4_comp1_dq[35]
+set_location_assignment PIN_CC19 -to ddr4_comp1_dq[36]
+set_location_assignment PIN_CC31 -to ddr4_comp1_dq[37]
+set_location_assignment PIN_CF22 -to ddr4_comp1_dq[38]
+set_location_assignment PIN_CA31 -to ddr4_comp1_dq[39]
+set_location_assignment PIN_BW78  -to lpddr4_refclk_p
+set_location_assignment PIN_BH89  -to lpddr4_rzq
+set_location_assignment PIN_BM81  -to lpddr4_ck_p
+set_location_assignment PIN_BP81  -to lpddr4_ck_n
+set_location_assignment PIN_BH92  -to lpddr4_reset_n
+set_location_assignment PIN_BR81  -to lpddr4_cke
+set_location_assignment PIN_BR78  -to lpddr4_cs_n
+set_location_assignment PIN_BR89  -to lpddr4_ca[0]
+set_location_assignment PIN_BU89  -to lpddr4_ca[1]
+set_location_assignment PIN_BR92  -to lpddr4_ca[2]
+set_location_assignment PIN_BU92  -to lpddr4_ca[3]
+set_location_assignment PIN_BW89  -to lpddr4_ca[4]
+set_location_assignment PIN_CA89  -to lpddr4_ca[5]
+set_location_assignment PIN_CH69  -to lpddr4_dqs_p[0]
+set_location_assignment PIN_BW69  -to lpddr4_dqs_p[1]
+set_location_assignment PIN_CH89  -to lpddr4_dqs_p[2]
+set_location_assignment PIN_CL88  -to lpddr4_dqs_p[3]
+set_location_assignment PIN_CF69  -to lpddr4_dqs_n[0]
+set_location_assignment PIN_CA69  -to lpddr4_dqs_n[1]
+set_location_assignment PIN_CF89  -to lpddr4_dqs_n[2]
+set_location_assignment PIN_CK88  -to lpddr4_dqs_n[3]
+set_location_assignment PIN_CA62  -to lpddr4_dm[0]
+set_location_assignment PIN_BU62  -to lpddr4_dm[1]
+set_location_assignment PIN_CF81  -to lpddr4_dm[2]
+set_location_assignment PIN_CK85  -to lpddr4_dm[3]
+set_location_assignment PIN_CA71  -to lpddr4_dq[0]
+set_location_assignment PIN_CC71  -to lpddr4_dq[1]
+set_location_assignment PIN_CH71  -to lpddr4_dq[2]
+set_location_assignment PIN_CF71  -to lpddr4_dq[3]
+set_location_assignment PIN_CH62  -to lpddr4_dq[4]
+set_location_assignment PIN_CF62  -to lpddr4_dq[5]
+set_location_assignment PIN_CH59  -to lpddr4_dq[6]
+set_location_assignment PIN_CF59  -to lpddr4_dq[7]
+set_location_assignment PIN_BR59  -to lpddr4_dq[8]
+set_location_assignment PIN_BU59  -to lpddr4_dq[9]
+set_location_assignment PIN_BW59  -to lpddr4_dq[10]
+set_location_assignment PIN_CA59  -to lpddr4_dq[11]
+set_location_assignment PIN_BU71  -to lpddr4_dq[12]
+set_location_assignment PIN_BU69  -to lpddr4_dq[13]
+set_location_assignment PIN_BR71  -to lpddr4_dq[14]
+set_location_assignment PIN_BR69  -to lpddr4_dq[15]
+set_location_assignment PIN_CC92  -to lpddr4_dq[16]
+set_location_assignment PIN_CF92  -to lpddr4_dq[17]
+set_location_assignment PIN_CA92  -to lpddr4_dq[18]
+set_location_assignment PIN_CH92  -to lpddr4_dq[19]
+set_location_assignment PIN_CC81  -to lpddr4_dq[20]
+set_location_assignment PIN_CF78  -to lpddr4_dq[21]
+set_location_assignment PIN_CH78  -to lpddr4_dq[22]
+set_location_assignment PIN_CA81  -to lpddr4_dq[23]
+set_location_assignment PIN_CL82  -to lpddr4_dq[24]
+set_location_assignment PIN_CK80  -to lpddr4_dq[25]
+set_location_assignment PIN_CK76  -to lpddr4_dq[26]
+set_location_assignment PIN_CL76  -to lpddr4_dq[27]
+set_location_assignment PIN_CK97  -to lpddr4_dq[28]
+set_location_assignment PIN_CL97  -to lpddr4_dq[29]
+set_location_assignment PIN_CK94  -to lpddr4_dq[30]
+set_location_assignment PIN_CL91  -to lpddr4_dq[31]
+set_location_assignment PIN_T65  -to mipi_fmc_clk2_m2c_p
+set_location_assignment PIN_D74  -to mipi_1v2_cam_ck_p
+set_location_assignment PIN_F74  -to mipi_1v2_cam_ck_n
+set_location_assignment PIN_K77  -to mipi_1v2_cam_d_p[0]
+set_location_assignment PIN_F77  -to mipi_1v2_cam_d_p[1]
+set_location_assignment PIN_M67  -to mipi_1v2_cam_d_p[2]
+set_location_assignment PIN_H67  -to mipi_1v2_cam_d_p[3]
+set_location_assignment PIN_M77  -to mipi_1v2_cam_d_n[0]
+set_location_assignment PIN_H77  -to mipi_1v2_cam_d_n[1]
+set_location_assignment PIN_K67  -to mipi_1v2_cam_d_n[2]
+set_location_assignment PIN_F67  -to mipi_1v2_cam_d_n[3]
+set_location_assignment PIN_AC79 -to mipi_rzq
+set_location_assignment PIN_CH4  -to fmc_mipi_clk_sel
+set_location_assignment PIN_BM22 -to mipi_3v3_cam_pwren
+set_location_assignment PIN_CF12 -to mipi_3v3_cam_led
+set_location_assignment PIN_BB16 -to sma_refclk_p
+set_location_assignment PIN_CB1  -to sma_rx1_p
+set_location_assignment PIN_CB3  -to sma_rx1_n
+set_location_assignment PIN_BY7  -to sma_tx1_p
+set_location_assignment PIN_BY10 -to sma_tx1_n
+set_location_assignment PIN_BV1  -to sma_rx2_p
+set_location_assignment PIN_BV3  -to sma_rx2_n
+set_location_assignment PIN_BT7  -to sma_tx2_p
+set_location_assignment PIN_BT10 -to sma_tx2_n
+set_location_assignment PIN_BC29 -to sfp_refclk_p
+set_location_assignment PIN_BN1  -to sfp1_rx_p
+set_location_assignment PIN_BN3  -to sfp1_rx_n
+set_location_assignment PIN_BL7  -to sfp1_tx_p
+set_location_assignment PIN_BL10 -to sfp1_tx_n
+set_location_assignment PIN_BJ1  -to sfp2_rx_p
+set_location_assignment PIN_BJ3  -to sfp2_rx_n
+set_location_assignment PIN_BG7  -to sfp2_tx_p
+set_location_assignment PIN_BG10 -to sfp2_tx_n
+set_location_assignment PIN_BB120 -to qsfp1_refclk_p
+set_location_assignment PIN_AV120 -to qsfp2_refclk_p
+set_location_assignment PIN_BV135 -to qsfp1_rx_p[0]
+set_location_assignment PIN_BF135 -to qsfp1_rx_p[1]
+set_location_assignment PIN_BN135 -to qsfp1_rx_p[2]
+set_location_assignment PIN_BJ135 -to qsfp1_rx_p[3]
+set_location_assignment PIN_BV133 -to qsfp1_rx_n[0]
+set_location_assignment PIN_BF133 -to qsfp1_rx_n[1]
+set_location_assignment PIN_BN133 -to qsfp1_rx_n[2]
+set_location_assignment PIN_BJ133 -to qsfp1_rx_n[3]
+set_location_assignment PIN_BY129 -to qsfp1_tx_p[0]
+set_location_assignment PIN_BG129 -to qsfp1_tx_p[1]
+set_location_assignment PIN_BT129 -to qsfp1_tx_p[2]
+set_location_assignment PIN_BL129 -to qsfp1_tx_p[3]
+set_location_assignment PIN_BY126 -to qsfp1_tx_n[0]
+set_location_assignment PIN_BG126 -to qsfp1_tx_n[1]
+set_location_assignment PIN_BT126 -to qsfp1_tx_n[2]
+set_location_assignment PIN_BL126 -to qsfp1_tx_n[3]
+set_location_assignment PIN_BD135 -to qsfp2_rx_p[0]
+set_location_assignment PIN_AV135 -to qsfp2_rx_p[1]
+set_location_assignment PIN_BB135 -to qsfp2_rx_p[2]
+set_location_assignment PIN_AY135 -to qsfp2_rx_p[3]
+set_location_assignment PIN_BD133 -to qsfp2_rx_n[0]
+set_location_assignment PIN_AV133 -to qsfp2_rx_n[1]
+set_location_assignment PIN_BB133 -to qsfp2_rx_n[2]
+set_location_assignment PIN_AY133 -to qsfp2_rx_n[3]
+set_location_assignment PIN_BE129 -to qsfp2_tx_p[0]
+set_location_assignment PIN_AW129 -to qsfp2_tx_p[1]
+set_location_assignment PIN_BC129 -to qsfp2_tx_p[2]
+set_location_assignment PIN_BA129 -to qsfp2_tx_p[3]
+set_location_assignment PIN_BE126 -to qsfp2_tx_n[0]
+set_location_assignment PIN_AW126 -to qsfp2_tx_n[1]
+set_location_assignment PIN_BC126 -to qsfp2_tx_n[2]
+set_location_assignment PIN_BA126 -to qsfp2_tx_n[3]
+set_location_assignment PIN_AP16 -to fmc_gbtclk0_m2c_p
+set_location_assignment PIN_AV16 -to fmc_gbtclk1_m2c_p
+set_location_assignment PIN_AV1  -to fmc_rx_p[0]
+set_location_assignment PIN_AT1  -to fmc_rx_p[1]
+set_location_assignment PIN_AP1  -to fmc_rx_p[2]
+set_location_assignment PIN_AM1  -to fmc_rx_p[3]
+set_location_assignment PIN_BF1  -to fmc_rx_p[4]
+set_location_assignment PIN_BD1  -to fmc_rx_p[5]
+set_location_assignment PIN_BB1  -to fmc_rx_p[6]
+set_location_assignment PIN_AY1  -to fmc_rx_p[7]
+set_location_assignment PIN_AV3  -to fmc_rx_n[0]
+set_location_assignment PIN_AT3  -to fmc_rx_n[1]
+set_location_assignment PIN_AP3  -to fmc_rx_n[2]
+set_location_assignment PIN_AM3  -to fmc_rx_n[3]
+set_location_assignment PIN_BF3  -to fmc_rx_n[4]
+set_location_assignment PIN_BD3  -to fmc_rx_n[5]
+set_location_assignment PIN_BB3  -to fmc_rx_n[6]
+set_location_assignment PIN_AY3  -to fmc_rx_n[7]
+set_location_assignment PIN_AU7  -to fmc_tx_p[0]
+set_location_assignment PIN_AR7  -to fmc_tx_p[1]
+set_location_assignment PIN_AN7  -to fmc_tx_p[2]
+set_location_assignment PIN_AL7  -to fmc_tx_p[3]
+set_location_assignment PIN_BE7  -to fmc_tx_p[4]
+set_location_assignment PIN_BC7  -to fmc_tx_p[5]
+set_location_assignment PIN_BA7  -to fmc_tx_p[6]
+set_location_assignment PIN_AW7  -to fmc_tx_p[7]
+set_location_assignment PIN_AU10 -to fmc_tx_n[0]
+set_location_assignment PIN_AR10 -to fmc_tx_n[1]
+set_location_assignment PIN_AN10 -to fmc_tx_n[2]
+set_location_assignment PIN_AL10 -to fmc_tx_n[3]
+set_location_assignment PIN_BE10 -to fmc_tx_n[4]
+set_location_assignment PIN_BC10 -to fmc_tx_n[5]
+set_location_assignment PIN_BA10 -to fmc_tx_n[6]
+set_location_assignment PIN_AW10 -to fmc_tx_n[7]
+set_location_assignment PIN_A45  -to falap0
+set_location_assignment PIN_B45  -to falap1
+set_location_assignment PIN_B51  -to falap2
+set_location_assignment PIN_A54  -to falap3
+set_location_assignment PIN_A63  -to falap4
+set_location_assignment PIN_B56  -to falap5
+set_location_assignment PIN_D44  -to falap6
+set_location_assignment PIN_F47  -to falap7
+set_location_assignment PIN_M47  -to falap8
+set_location_assignment PIN_F55  -to falap9
+set_location_assignment PIN_M58  -to falap10
+set_location_assignment PIN_H58  -to falap11
+set_location_assignment PIN_Y58  -to falap12
+set_location_assignment PIN_V47  -to falap13
+set_location_assignment PIN_K44  -to falap14
+set_location_assignment PIN_V58  -to falap15
+set_location_assignment PIN_P44  -to falap16
+set_location_assignment PIN_AG83 -to falap17
+set_location_assignment PIN_AG57 -to falap18
+set_location_assignment PIN_B85  -to falap19
+set_location_assignment PIN_Y67  -to falap20
+set_location_assignment PIN_Y77  -to falap21
+set_location_assignment PIN_M74  -to falap22
+set_location_assignment PIN_AG72 -to falap23
+set_location_assignment PIN_P74  -to falap24
+set_location_assignment PIN_B66  -to falap25
+set_location_assignment PIN_AC64 -to falap26
+set_location_assignment PIN_V77  -to falap27
+set_location_assignment PIN_AC53 -to falap28
+set_location_assignment PIN_F8   -to falap29
+set_location_assignment PIN_C2   -to falap30
+set_location_assignment PIN_F4   -to falap31
+set_location_assignment PIN_G2   -to falap32
+set_location_assignment PIN_J1   -to falap33
+set_location_assignment PIN_B42  -to falan0
+set_location_assignment PIN_A48  -to falan1
+set_location_assignment PIN_A51  -to falan2
+set_location_assignment PIN_B54  -to falan3
+set_location_assignment PIN_B60  -to falan4
+set_location_assignment PIN_A60  -to falan5
+set_location_assignment PIN_F44  -to falan6
+set_location_assignment PIN_H47  -to falan7
+set_location_assignment PIN_K47  -to falan8
+set_location_assignment PIN_D55  -to falan9
+set_location_assignment PIN_K58  -to falan10
+set_location_assignment PIN_F58  -to falan11
+set_location_assignment PIN_Y55  -to falan12
+set_location_assignment PIN_T47  -to falan13
+set_location_assignment PIN_M44  -to falan14
+set_location_assignment PIN_T58  -to falan15
+set_location_assignment PIN_T44  -to falan16
+set_location_assignment PIN_AC83 -to falan17
+set_location_assignment PIN_AG53 -to falan18
+set_location_assignment PIN_A85  -to falan19
+set_location_assignment PIN_Y65  -to falan20
+set_location_assignment PIN_Y74  -to falan21
+set_location_assignment PIN_K74  -to falan22
+set_location_assignment PIN_AG75 -to falan23
+set_location_assignment PIN_T74  -to falan24
+set_location_assignment PIN_A66  -to falan25
+set_location_assignment PIN_AG64 -to falan26
+set_location_assignment PIN_T77  -to falan27
+set_location_assignment PIN_AC50 -to falan28
+set_location_assignment PIN_H8   -to falan29
+set_location_assignment PIN_D4   -to falan30
+set_location_assignment PIN_K4   -to falan31
+set_location_assignment PIN_J2   -to falan32
+set_location_assignment PIN_G1   -to falan33
+set_location_assignment PIN_B23  -to rgmii_rxclk
+set_location_assignment PIN_B20  -to rgmii_rxctl
+set_location_assignment PIN_A30  -to rgmii_rxd[0]
+set_location_assignment PIN_B30  -to rgmii_rxd[1]
+set_location_assignment PIN_A33  -to rgmii_rxd[2]
+set_location_assignment PIN_A35  -to rgmii_rxd[3]
+set_location_assignment PIN_B14  -to rgmii_txclk
+set_location_assignment PIN_A14  -to rgmii_txctl
+set_location_assignment PIN_A8   -to rgmii_txd[0]
+set_location_assignment PIN_B4   -to rgmii_txd[1]
+set_location_assignment PIN_A11  -to rgmii_txd[2]
+set_location_assignment PIN_B11  -to rgmii_txd[3]
+set_location_assignment PIN_B26  -to rgmii_mdc
+set_location_assignment PIN_A39  -to rgmii_mdio
+set_location_assignment PIN_B35  -to rgmii_led2_intn
+set_location_assignment PIN_D34  -to rgmii_resetn
+set_location_assignment PIN_F24  -to enet2_intn
+set_location_assignment PIN_F27  -to enet2_resetn
+set_location_assignment PIN_D24  -to enet2_mdio
+set_location_assignment PIN_H27  -to enet2_mdc
+set_location_assignment PIN_B70  -to sgmii_enet2_rxp
+set_location_assignment PIN_A70  -to sgmii_enet2_rxn
+set_location_assignment PIN_B73  -to sgmii_enet2_txp
+set_location_assignment PIN_A76  -to sgmii_enet2_txn
+set_location_assignment PIN_AT120  -to enet1_refclk_p
+set_location_assignment PIN_BK118  -to enet1_intn
+set_location_assignment PIN_BM118  -to enet1_resetn
+set_location_assignment PIN_BM112  -to enet1_mdio
+set_location_assignment PIN_BP112  -to enet1_mdc
+set_location_assignment PIN_AK135  -to sgmii_enet1_rxp
+set_location_assignment PIN_AK133  -to sgmii_enet1_rxn
+set_location_assignment PIN_AL129  -to sgmii_enet1_txp
+set_location_assignment PIN_AL126  -to sgmii_enet1_txn
+set_location_assignment PIN_AP120 -to usb3_refclk_p
+set_location_assignment PIN_AM135 -to usb3_ssrx_0_p
+set_location_assignment PIN_AM133 -to usb3_ssrx_0_n
+set_location_assignment PIN_AN129 -to usb3_sstx_0_p
+set_location_assignment PIN_AN126 -to usb3_sstx_0_n
+set_location_assignment PIN_CG135 -to usb_3v3_flt_bar
+set_location_assignment PIN_CF121 -to usb_3v3_vbus_det
+set_location_assignment PIN_CF118 -to usb_3v3_usb31_id
+set_location_assignment PIN_CL128 -to usb_3v3_vbus_ctrl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to hvio6c_pllrefclk1
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to hvio6d_pllrefclk1
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to syspll_hvio_1a
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to syspll_hvio_1c
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_core_resetn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to syspll_clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sys_clock_i2c_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sys_clock_i2c_sda
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_3v3_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_3v3_sda
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to mipi_3v3_cam_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to mipi_3v3_cam_sda
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp_3v3_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp_3v3_sda
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fmc_scl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fmc_sda
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rs232b_ad0
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rs232b_ad1
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_pb[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_pb[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_pb[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_pb[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_sw[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_sw[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_sw[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to remote_fpga_user_sw[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to max_fpga_spare[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[4]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[5]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[6]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fpga_user_io[7]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to fpga_user_led[0]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to fpga_user_led[1]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to fpga_user_led[2]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to fpga_user_led[3]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to hsio_io[0]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to hsio_io[1]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to hsio_io[2]
+set_instance_assignment -name IO_STANDARD "1.1 V" -to hsio_io[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_3v3_prsntn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_3v3_tx_fault
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_3v3_rx_los
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_3v3_rs0
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_3v3_rs1
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_3v3_tx_dis
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_3v3_prsntn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_3v3_tx_fault
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_3v3_rx_los
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_3v3_rs0
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_3v3_rs1
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_3v3_tx_dis
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp1_link_act_ledn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to sfp2_link_act_ledn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp_3v3_int_l
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp1_3v3_modprs_l
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp1_3v3_seln
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp1_3v3_reset_l
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp1_3v3_lpmode
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp2_3v3_modprs_l
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp2_3v3_seln
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp2_3v3_reset_l
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp2_3v3_lpmode
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp1_3v3_link_act_ledn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to qsfp2_3v3_link_act_ledn
+set_instance_assignment -name IO_STANDARD "1.1V TRUE DIFFERENTIAL SIGNALING" -to ptp_sample_clk_250m_p
+set_instance_assignment -name IO_STANDARD "1.1V TRUE DIFFERENTIAL SIGNALING" -to tod_master_clk_125m_p
+set_instance_assignment -name IO_STANDARD "1.2V TRUE DIFFERENTIAL SIGNALING" -to ddr4_comp_refclk_p
+set_instance_assignment -name IO_STANDARD "1.2V TRUE DIFFERENTIAL SIGNALING" -to ddr4_comp1_refclk_p
+set_instance_assignment -name IO_STANDARD "1.1V TRUE DIFFERENTIAL SIGNALING" -to lpddr4_refclk_p
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to sma_refclk_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_rx1_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_tx1_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_rx2_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_tx2_p
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to sfp_refclk_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sfp1_rx_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sfp1_tx_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sfp2_rx_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sfp2_tx_p
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to qsfp1_refclk_p
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to qsfp2_refclk_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp1_rx_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp1_tx_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp1_rx_n[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp1_tx_n[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp2_rx_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp2_tx_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp2_rx_n[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to qsfp2_tx_n[*]
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to fmc_gbtclk0_m2c_p
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to fmc_gbtclk1_m2c_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to fmc_rx_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to fmc_rx_n[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to fmc_tx_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to fmc_tx_n[*]
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to enet1_refclk_p
+set_instance_assignment -name IO_STANDARD "CURRENT MODE LOGIC (CML)" -to usb3_refclk_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_rx1_n
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_tx1_n
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_rx2_n
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sma_tx2_n
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap0
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap1
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap2
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap3
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap4
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap5
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap6
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap7
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap8
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap9
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap10
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap11
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap12
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap13
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap14
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap15
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap16
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap17
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap18
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap19
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap20
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap21
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap22
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap23
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap24
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap25
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap26
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap27
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falap28
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falap29
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falap30
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falap31
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falap32
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falap33
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan0
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan1
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan2
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan3
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan4
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan5
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan6
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan7
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan8
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan9
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan10
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan11
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan12
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan13
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan14
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan15
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan16
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan17
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan18
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan19
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan20
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan21
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan22
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan23
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan24
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan25
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan26
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan27
+set_instance_assignment -name IO_STANDARD "1.2 V" -to falan28
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falan29
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falan30
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falan31
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falan32
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to falan33
+set_instance_assignment -name IO_STANDARD "1.8-V LVCMOS" -to hps_gpio[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to mipi_fmc_clk2_m2c_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to mipi_1v2_cam_ck_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to mipi_1v2_cam_ck_n
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to mipi_1v2_cam_d_p[*]
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to mipi_1v2_cam_d_n[*]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to fmc_mipi_clk_sel
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to mipi_3v3_cam_pwren
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to mipi_3v3_cam_led
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_rxclk
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_rxctl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_rxd[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_rxd[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_rxd[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_rxd[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_txclk
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_txctl
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_txd[0]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_txd[1]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_txd[2]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_txd[3]
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_mdc
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_mdio
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_led2_intn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to rgmii_resetn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet2_intn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet2_resetn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet2_mdio
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet2_mdc
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet2_rxp
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet2_rxn
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet2_txp
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet2_txn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet1_intn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet1_resetn
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet1_mdio
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to enet1_mdc
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet1_rxp
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet1_rxn
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet1_txp
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to sgmii_enet1_txn
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to usb3_ssrx_0_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to usb3_ssrx_0_n
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to usb3_sstx_0_p
+set_instance_assignment -name IO_STANDARD "HIGH SPEED DIFFERENTIAL I/O" -to usb3_sstx_0_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to usb_3v3_flt_bar
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to usb_3v3_vbus_det
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to usb_3v3_usb31_id
+set_instance_assignment -name IO_STANDARD "3.3-V LVCMOS" -to usb_3v3_vbus_ctrl

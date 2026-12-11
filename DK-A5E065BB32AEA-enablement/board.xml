@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<board schema_version="1.0">
+  <vendor>altera.com</vendor>
+  <name>DK-A5E065BB32AEA</name>
+  <library>board</library>
+  <version>1.0</version>
+  <display_name>Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA</display_name>
+  <device_family>Agilex 5</device_family>
+  <device_part>A5ED065BB32AE4S</device_part>
+  <product_url>https://www.altera.com/products/devkit/po-3284/agilex-5-fpga-e-series-065b-premium-development-kit</product_url>
+  <quartus_version>26.3.1</quartus_version>
+  <qsf_path>board.qsf</qsf_path>
+  <top_entity>top.v</top_entity>
+  <package_name>DK-A5E065BB32AEA-enablement</package_name>
+  <package_description>Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA with HPS OOBE enabled</package_description>
+  <image>./agilex-5-fpga-soc-e-series-065b-dev-kit.png</image>
+  <board_ip>
+    <ip>
+      <peripheral>Reset release</peripheral>
+      <display_name>reset_release_0</display_name>
+      <path>./ip/reset_release.ip</path>
+    </ip>
+    <ip>
+      <peripheral>PLL_REFCLK</peripheral>
+      <display_name>clock</display_name>
+      <path>./ip/qsys_top_clock_in.ip</path>
+    </ip>
+    <ip>
+      <peripheral>EMIF</peripheral>
+      <display_name>emif_io96b_lpddr4_0</display_name>
+      <path>./ip/qsys_top_emif_io96b_lpddr4_1.ip</path>
+    </ip>
+    <ip>
+      <peripheral>I2C</peripheral>
+      <display_name>i2c_0</display_name>
+      <path>./ip/qsys_top_i2c_0.ip</path>
+    </ip>
+    <ip>
+      <peripheral>PIO0</peripheral>
+      <display_name>pio_led_0</display_name>
+      <path>./ip/qsys_top_pio_0.ip</path>
+    </ip>
+    <ip>
+      <peripheral>PIO1</peripheral>
+      <display_name>pio_pb_1</display_name>
+      <path>./ip/qsys_top_pio_1.ip</path>
+    </ip>
+    <ip>
+      <peripheral>ResetBridge</peripheral>
+      <display_name>reset</display_name>
+      <path>./ip/qsys_top_reset_bridge_0.ip</path>
+    </ip>
+    <ip>
+      <peripheral>SPI</peripheral>
+      <display_name>spi_0</display_name>
+      <path>./ip/qsys_top_spi_0.ip</path>
+    </ip>
+    <ip peripheral_group="GTS">
+      <peripheral>FMC</peripheral>
+      <display_name>direct_phy_gts_fmc_0</display_name>
+      <path>./ip/ftile_xcvr_test_directphy_gts_2.ip</path>
+    </ip>
+    <ip peripheral_group="GTS">
+      <peripheral>SFP</peripheral>
+      <display_name>direct_phy_gts_sfp_0</display_name>
+      <path>./ip/ftile_xcvr_test_directphy_gts_1.ip</path>
+    </ip>
+    <ip peripheral_group="GTS">
+      <peripheral>SMA</peripheral>
+      <display_name>direct_phy_gts_sma_0</display_name>
+      <path>./ip/ftile_xcvr_test_intel_directphy_gts_0.ip</path>
+    </ip>
+    <ip peripheral_group="GTS">
+      <peripheral>QSFP</peripheral>
+      <display_name>direct_phy_gts_qsfp_0</display_name>
+      <path>./ip/ftile_xcvr_test_directphy_gts_3.ip</path>
+    </ip>
+    <ip peripheral_group="TSE">
+      <peripheral>RGMII</peripheral>
+      <display_name>tse_rgmii_0</display_name>
+      <path>./ip/qsys_top_intel_eth_tse_0.ip</path>
+    </ip>
+    <ip peripheral_group="TSE">
+      <peripheral>SGMII</peripheral>
+      <display_name>tse_sgmii_0</display_name>
+      <path>./ip/qsys_top_sys_tse_0.ip</path>
+    </ip>
+    <ip>
+      <peripheral>DPHY</peripheral>
+      <display_name>dphy_0</display_name>
+      <path>./ip/mipi_subsystem_mipi_dphy_0.ip</path>
+    </ip>
+  </board_ip>
+  <slots>
+    <slot name="FMC+" />
+    <slot name="HPS">
+      <card>
+        <vendor>altera.com</vendor>
+        <name>HPS-OOBE</name>
+        <library>card</library>
+        <version>1.0</version>
+        <display_name>HPS OOBE</display_name>
+      </card>
+    </slot>
+  </slots>
+</board>
