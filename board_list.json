@@ -1,0 +1,584 @@
+[
+  {
+    "schema_version": "1.0",
+    "vendor": "altera.com",
+    "name": "DK-A5E065AB32AEA",
+    "library": "board",
+    "version": "1.0",
+    "display_name": "Agilex 5 FPGA E-Series 065A Premium Development Kit DK-A5E065AB32AEA",
+    "device_family": "Agilex 5",
+    "device_part": "A5ED065AB32AE1V",
+    "product_url": "https://www.altera.com/products/devkit/po-3285/agilex-5-fpga-e-series-065a-premium-development-kit",
+    "quartus_version": "26.3.1",
+    "qsf_path": "board.qsf",
+    "top_entity": "top.v",
+    "package_name": "DK-A5E065AB32AEA",
+    "package_description": "Agilex 5 FPGA E-Series 065A Premium Development Kit DK-A5E065AB32AEA",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065AB32AEA/agilex-5-fpga-soc-e-series-065a-dev-kit.png",
+    "board_ip": {
+      "ip": [
+        {
+          "peripheral": "Reset release",
+          "display_name": "reset_release_0",
+          "path": "./ip/reset_release.ip"
+        },
+        {
+          "peripheral": "PLL_REFCLK",
+          "display_name": "clock",
+          "path": "./ip/qsys_top_clock_in.ip"
+        },
+        {
+          "peripheral": "EMIF",
+          "display_name": "emif_io96b_lpddr4_0",
+          "path": "./ip/qsys_top_emif_io96b_lpddr4_0.ip"
+        },
+        {
+          "peripheral": "I2C",
+          "display_name": "i2c_0",
+          "path": "./ip/qsys_top_i2c_0.ip"
+        },
+        {
+          "peripheral": "PIO0",
+          "display_name": "pio_led_0",
+          "path": "./ip/qsys_top_pio_0.ip"
+        },
+        {
+          "peripheral": "PIO1",
+          "display_name": "pio_pb_1",
+          "path": "./ip/qsys_top_pio_1.ip"
+        },
+        {
+          "peripheral": "ResetBridge",
+          "display_name": "reset",
+          "path": "./ip/qsys_top_reset_bridge_0.ip"
+        },
+        {
+          "peripheral": "SPI",
+          "display_name": "spi_0",
+          "path": "./ip/qsys_top_spi_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "FMC",
+          "display_name": "direct_phy_gts_fmc_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_2.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "QSFP",
+          "display_name": "direct_phy_gts_qsfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_3.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SFP",
+          "display_name": "direct_phy_gts_sfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_1.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SMA",
+          "display_name": "direct_phy_gts_sma_0",
+          "path": "./ip/ftile_xcvr_test_intel_directphy_gts_0.ip"
+        },
+        {
+          "peripheral": "DPHY",
+          "display_name": "dphy_0",
+          "path": "./ip/mipi_subsystem_mipi_dphy.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "RGMII",
+          "display_name": "tse_rgmii_0",
+          "path": "./ip/qsys_top_intel_eth_tse_0.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "SGMII",
+          "display_name": "tse_sgmii_0",
+          "path": "./ip/qsys_top_sys_tse_0.ip"
+        }
+      ]
+    },
+    "slots": {
+      "slot": [
+        {
+          "name": "FMC+"
+        },
+        {
+          "name": "HPS"
+        }
+      ]
+    },
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065AB32AEA.zip"
+  },
+  {
+    "schema_version": "1.0",
+    "vendor": "altera.com",
+    "name": "DK-A5E065BB32AEA",
+    "library": "board",
+    "version": "1.0",
+    "display_name": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA",
+    "device_family": "Agilex 5",
+    "device_part": "A5ED065BB32AE4S",
+    "product_url": "https://www.altera.com/products/devkit/po-3284/agilex-5-fpga-e-series-065b-premium-development-kit",
+    "quartus_version": "26.3.1",
+    "qsf_path": "board.qsf",
+    "top_entity": "top.v",
+    "package_name": "DK-A5E065BB32AEA",
+    "package_description": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065BB32AEA/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
+    "board_ip": {
+      "ip": [
+        {
+          "peripheral": "Reset release",
+          "display_name": "reset_release_0",
+          "path": "./ip/reset_release.ip"
+        },
+        {
+          "peripheral": "PLL_REFCLK",
+          "display_name": "clock",
+          "path": "./ip/qsys_top_clock_in.ip"
+        },
+        {
+          "peripheral": "EMIF",
+          "display_name": "emif_io96b_lpddr4_0",
+          "path": "./ip/qsys_top_emif_io96b_lpddr4_1.ip"
+        },
+        {
+          "peripheral": "I2C",
+          "display_name": "i2c_0",
+          "path": "./ip/qsys_top_i2c_0.ip"
+        },
+        {
+          "peripheral": "PIO0",
+          "display_name": "pio_led_0",
+          "path": "./ip/qsys_top_pio_0.ip"
+        },
+        {
+          "peripheral": "PIO1",
+          "display_name": "pio_pb_1",
+          "path": "./ip/qsys_top_pio_1.ip"
+        },
+        {
+          "peripheral": "ResetBridge",
+          "display_name": "reset",
+          "path": "./ip/qsys_top_reset_bridge_0.ip"
+        },
+        {
+          "peripheral": "SPI",
+          "display_name": "spi_0",
+          "path": "./ip/qsys_top_spi_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "FMC",
+          "display_name": "direct_phy_gts_fmc_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_2.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SFP",
+          "display_name": "direct_phy_gts_sfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_1.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SMA",
+          "display_name": "direct_phy_gts_sma_0",
+          "path": "./ip/ftile_xcvr_test_intel_directphy_gts_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "QSFP",
+          "display_name": "direct_phy_gts_qsfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_3.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "RGMII",
+          "display_name": "tse_rgmii_0",
+          "path": "./ip/qsys_top_intel_eth_tse_0.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "SGMII",
+          "display_name": "tse_sgmii_0",
+          "path": "./ip/qsys_top_sys_tse_0.ip"
+        },
+        {
+          "peripheral": "DPHY",
+          "display_name": "dphy_0",
+          "path": "./ip/mipi_subsystem_mipi_dphy_0.ip"
+        }
+      ]
+    },
+    "slots": {
+      "slot": [
+        {
+          "name": "FMC+"
+        },
+        {
+          "name": "HPS"
+        }
+      ]
+    },
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065BB32AEA.zip"
+  },
+  {
+    "schema_version": "1.0",
+    "vendor": "altera.com",
+    "name": "DK-A5E065BB32AEA",
+    "library": "board",
+    "version": "1.0",
+    "display_name": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA",
+    "device_family": "Agilex 5",
+    "device_part": "A5ED065BB32AE4S",
+    "product_url": "https://www.altera.com/products/devkit/po-3284/agilex-5-fpga-e-series-065b-premium-development-kit",
+    "quartus_version": "26.3.1",
+    "qsf_path": "board.qsf",
+    "top_entity": "top.v",
+    "package_name": "DK-A5E065BB32AEA-enablement",
+    "package_description": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA with HPS OOBE enabled",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065BB32AEA-enablement/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
+    "board_ip": {
+      "ip": [
+        {
+          "peripheral": "Reset release",
+          "display_name": "reset_release_0",
+          "path": "./ip/reset_release.ip"
+        },
+        {
+          "peripheral": "PLL_REFCLK",
+          "display_name": "clock",
+          "path": "./ip/qsys_top_clock_in.ip"
+        },
+        {
+          "peripheral": "EMIF",
+          "display_name": "emif_io96b_lpddr4_0",
+          "path": "./ip/qsys_top_emif_io96b_lpddr4_1.ip"
+        },
+        {
+          "peripheral": "I2C",
+          "display_name": "i2c_0",
+          "path": "./ip/qsys_top_i2c_0.ip"
+        },
+        {
+          "peripheral": "PIO0",
+          "display_name": "pio_led_0",
+          "path": "./ip/qsys_top_pio_0.ip"
+        },
+        {
+          "peripheral": "PIO1",
+          "display_name": "pio_pb_1",
+          "path": "./ip/qsys_top_pio_1.ip"
+        },
+        {
+          "peripheral": "ResetBridge",
+          "display_name": "reset",
+          "path": "./ip/qsys_top_reset_bridge_0.ip"
+        },
+        {
+          "peripheral": "SPI",
+          "display_name": "spi_0",
+          "path": "./ip/qsys_top_spi_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "FMC",
+          "display_name": "direct_phy_gts_fmc_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_2.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SFP",
+          "display_name": "direct_phy_gts_sfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_1.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SMA",
+          "display_name": "direct_phy_gts_sma_0",
+          "path": "./ip/ftile_xcvr_test_intel_directphy_gts_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "QSFP",
+          "display_name": "direct_phy_gts_qsfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_3.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "RGMII",
+          "display_name": "tse_rgmii_0",
+          "path": "./ip/qsys_top_intel_eth_tse_0.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "SGMII",
+          "display_name": "tse_sgmii_0",
+          "path": "./ip/qsys_top_sys_tse_0.ip"
+        },
+        {
+          "peripheral": "DPHY",
+          "display_name": "dphy_0",
+          "path": "./ip/mipi_subsystem_mipi_dphy_0.ip"
+        }
+      ]
+    },
+    "slots": {
+      "slot": [
+        {
+          "name": "FMC+"
+        },
+        {
+          "name": "HPS",
+          "card": [
+            {
+              "vendor": "altera.com",
+              "name": "HPS-OOBE",
+              "library": "card",
+              "version": "1.0",
+              "display_name": "HPS OOBE"
+            }
+          ]
+        }
+      ]
+    },
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065BB32AEA-enablement.zip"
+  },
+  {
+    "schema_version": "1.0",
+    "vendor": "altera.com",
+    "name": "DK-A5E065BB32AEA",
+    "library": "board",
+    "version": "1.0",
+    "display_name": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA",
+    "device_family": "Agilex 5",
+    "device_part": "A5ED065BB32AE4S",
+    "product_url": "https://www.altera.com/products/devkit/po-3284/agilex-5-fpga-e-series-065b-premium-development-kit",
+    "quartus_version": "26.3.1",
+    "qsf_path": "board.qsf",
+    "top_entity": "top.v",
+    "package_name": "DK-A5E065BB32AEA-enablement-nextera-vivdio",
+    "package_description": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA with Nextera 12G SDI Card and HPS OOBE enabled",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065BB32AEA-enablement-nextera-vivdio/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
+    "board_ip": {
+      "ip": [
+        {
+          "peripheral": "Reset release",
+          "display_name": "reset_release_0",
+          "path": "./ip/reset_release.ip"
+        },
+        {
+          "peripheral": "PLL_REFCLK",
+          "display_name": "clock",
+          "path": "./ip/qsys_top_clock_in.ip"
+        },
+        {
+          "peripheral": "EMIF",
+          "display_name": "emif_io96b_lpddr4_0",
+          "path": "./ip/qsys_top_emif_io96b_lpddr4_1.ip"
+        },
+        {
+          "peripheral": "I2C",
+          "display_name": "i2c_0",
+          "path": "./ip/qsys_top_i2c_0.ip"
+        },
+        {
+          "peripheral": "PIO0",
+          "display_name": "pio_led_0",
+          "path": "./ip/qsys_top_pio_0.ip"
+        },
+        {
+          "peripheral": "PIO1",
+          "display_name": "pio_pb_1",
+          "path": "./ip/qsys_top_pio_1.ip"
+        },
+        {
+          "peripheral": "ResetBridge",
+          "display_name": "reset",
+          "path": "./ip/qsys_top_reset_bridge_0.ip"
+        },
+        {
+          "peripheral": "SPI",
+          "display_name": "spi_0",
+          "path": "./ip/qsys_top_spi_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "FMC",
+          "display_name": "direct_phy_gts_fmc_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_2.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SFP",
+          "display_name": "direct_phy_gts_sfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_1.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SMA",
+          "display_name": "direct_phy_gts_sma_0",
+          "path": "./ip/ftile_xcvr_test_intel_directphy_gts_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "QSFP",
+          "display_name": "direct_phy_gts_qsfp_0",
+          "path": "./ip/ftile_xcvr_test_directphy_gts_3.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "RGMII",
+          "display_name": "tse_rgmii_0",
+          "path": "./ip/qsys_top_intel_eth_tse_0.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "SGMII",
+          "display_name": "tse_sgmii_0",
+          "path": "./ip/qsys_top_sys_tse_0.ip"
+        },
+        {
+          "peripheral": "DPHY",
+          "display_name": "dphy_0",
+          "path": "./ip/mipi_subsystem_mipi_dphy_0.ip"
+        }
+      ]
+    },
+    "slots": {
+      "slot": [
+        {
+          "name": "FMC+",
+          "card": [
+            {
+              "vendor": "altera.com",
+              "name": "vivdio_12G_sdi_card",
+              "library": "card",
+              "version": "1.0",
+              "display_name": "Nextera 12G SDI Card"
+            }
+          ]
+        },
+        {
+          "name": "HPS",
+          "card": [
+            {
+              "vendor": "altera.com",
+              "name": "HPS-TB",
+              "library": "card",
+              "version": "1.0",
+              "display_name": "HPS Test Board"
+            }
+          ]
+        }
+      ]
+    },
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065BB32AEA-enablement-nextera-vivdio.zip"
+  },
+  {
+    "schema_version": "1.0",
+    "vendor": "altera.com",
+    "name": "MK-A5E065BB32AEA",
+    "library": "board",
+    "version": "1.0",
+    "display_name": "Agilex 5 FPGA and SoC E-Series 065B Modular Development Kit MK-A5E065BB32AEA",
+    "device_family": "Agilex 5",
+    "device_part": "A5ED065BB32AE4S",
+    "product_url": "https://www.altera.com/products/devkit/po-3274/agilex-5-fpga-and-soc-e-series-065b-modular-development-kit",
+    "quartus_version": "26.3.1",
+    "qsf_path": "board.qsf",
+    "top_entity": "top.v",
+    "package_name": "MK-A5E065BB32AEA",
+    "package_description": "Agilex 5 FPGA and SoC E-Series 065B Modular Development Kit MK-A5E065BB32AEA",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/MK-A5E065BB32AEA/agilex-5-fpga-e-series-modular-carrier-kit.png",
+    "board_ip": {
+      "ip": [
+        {
+          "peripheral": "Reset release",
+          "display_name": "reset_release_0",
+          "path": "./ip/reset_release.ip"
+        },
+        {
+          "peripheral": "PLL_REFCLK",
+          "display_name": "clock",
+          "path": "./ip/qsys_top_clock_in.ip"
+        },
+        {
+          "peripheral": "I2C",
+          "display_name": "i2c_0",
+          "path": "./ip/qsys_top_i2c_0.ip"
+        },
+        {
+          "peripheral": "PIO0",
+          "display_name": "pio_led_0",
+          "path": "./ip/qsys_top_pio_0.ip"
+        },
+        {
+          "peripheral": "PIO1",
+          "display_name": "pio_pb_1",
+          "path": "./ip/qsys_top_pio_1.ip"
+        },
+        {
+          "peripheral": "ResetBridge",
+          "display_name": "reset",
+          "path": "./ip/qsys_top_reset_bridge_0.ip"
+        },
+        {
+          "peripheral": "SPI",
+          "display_name": "spi_0",
+          "path": "./ip/qsys_top_spi_0.ip"
+        },
+        {
+          "peripheral": "EMIF",
+          "display_name": "emif_io96b_ddr4comp_0",
+          "path": "./ip/qsys_top_emif_io96b_ddr4comp_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "DP",
+          "display_name": "direct_phy_gts_dp_0",
+          "path": "./ip/gts_test_system_directphy_gts_0.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "FMC",
+          "display_name": "direct_phy_gts_fmc_0",
+          "path": "./ip/gts_test_system_directphy_gts_1.ip"
+        },
+        {
+          "peripheral_group": "GTS",
+          "peripheral": "SFP",
+          "display_name": "direct_phy_gts_sfp_0",
+          "path": "./ip/gts_test_system_directphy_gts_2.ip"
+        },
+        {
+          "peripheral_group": "TSE",
+          "peripheral": "SGMII",
+          "display_name": "tse_sgmii_0",
+          "path": "./ip/qsys_top_sys_tse_0.ip"
+        },
+        {
+          "peripheral": "DPHY",
+          "display_name": "dphy_0",
+          "path": "./ip/system_mipi_dphy_0.ip"
+        },
+        {
+          "peripheral": "PCIE",
+          "display_name": "gts_axis_pcie_0",
+          "path": "./ip/pcie_ed_dut.ip"
+        }
+      ]
+    },
+    "slots": {
+      "slot": [
+        {
+          "name": "FMC+"
+        }
+      ]
+    },
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/MK-A5E065BB32AEA.zip"
+  }
+]
