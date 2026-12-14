@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Board list",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "schema_version", "vendor", "name", "version", "display_name",
+      "device_family", "device_part", "download_url"
+    ],
+    "properties": {
+      "schema_version": { "$ref": "#/$defs/text" },
+      "vendor": { "$ref": "#/$defs/text" },
+      "name": { "$ref": "#/$defs/text" },
+      "version": { "$ref": "#/$defs/text" },
+      "display_name": { "$ref": "#/$defs/text" },
+      "device_family": { "$ref": "#/$defs/text" },
+      "device_part": { "$ref": "#/$defs/text" },
+      "library": { "$ref": "#/$defs/text" },
+      "product_url": { "type": "string", "pattern": "^https?://\\S+$" },
+      "quartus_version": { "$ref": "#/$defs/text" },
+      "qsf_path": { "$ref": "#/$defs/text" },
+      "top_entity": { "$ref": "#/$defs/text" },
+      "package_name": { "$ref": "#/$defs/text" },
+      "package_description": { "$ref": "#/$defs/text" },
+      "image": {
+        "type": "string",
+        "pattern": "^https://raw\\.githubusercontent\\.com/[^/]+/[^/]+/refs/heads/\\S+/\\S+$"
+      },
+      "download_url": {
+        "type": "string",
+        "pattern": "^https://raw\\.githubusercontent\\.com/[^/]+/[^/]+/refs/heads/\\S+/downloads/\\S+\\.zip$"
+      },
+      "board_ip": {
+        "type": "object",
+        "properties": {
+          "ip": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "peripheral": { "$ref": "#/$defs/text" },
+                "peripheral_group": { "$ref": "#/$defs/text" },
+                "display_name": { "$ref": "#/$defs/text" },
+                "path": { "$ref": "#/$defs/text" }
+              }
+            }
+          }
+        }
+      },
+      "slots": {
+        "type": "object",
+        "properties": {
+          "slot": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "$ref": "#/$defs/text" },
+                "card": { "type": "array", "items": { "type": "object" } }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" }
+  }
+}

@@ -1,0 +1,29 @@
+name: Board list email
+
+on:
+  workflow_run:
+    workflows: ['Generate board list']
+    types: [in_progress, completed]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: vars.BOARD_EMAIL_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          sparse-checkout: .github/scripts
+          persist-credentials: false
+      - name: Email board contributors
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
+          BOARD_EMAIL_TO: ${{ secrets.BOARD_EMAIL_TO }}
+        run: python3 -I .github/scripts/notify_board_list.py

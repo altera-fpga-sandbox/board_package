@@ -1,0 +1,14 @@
+name: Generate board list
+
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  list-boards:
+    if: github.ref_type == 'branch' && !github.event.deleted
+    uses: altera-fpga-sandbox/board_package/.github/workflows/update-board-list.yml@main
