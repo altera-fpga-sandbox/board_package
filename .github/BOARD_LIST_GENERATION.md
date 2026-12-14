@@ -2,14 +2,13 @@
 
 ## Manual upload and first run
 
-1. On `main` (the default branch), upload `.github/scripts/` including this
-   guide, both Python scripts, the schema and `requirements.txt`. Preserve the
+1. On `main` (the default branch), upload this guide to `.github/` and
+   `generate_board_list.py`, the schema and `requirements.txt` to `.github/scripts/`. Preserve the
    directory structure. Do not upload local `.git/` or `.quartus/` directories.
-2. Upload the [shared workflow](../workflows/update-board-list.yml) and
-   [optional email workflow](../workflows/notify-board-list.yml) under
+2. Upload the [shared workflow](workflows/update-board-list.yml) under
    `.github/workflows/` on `main`. Enable Actions and ensure repository rules
    allow the workflow's `contents: write` token to push to participating branches.
-3. Upload the [trigger](../workflows/generate-board-list.yml) last, on `main`
+3. Upload the [trigger](workflows/generate-board-list.yml) last, on `main`
    and each existing target branch. New branches based on `main` inherit it.
    Only the trigger needs maintenance outside `main`. The generator and
    schema always come from `main`.
@@ -27,47 +26,20 @@ Changes to `board_list.json` and `downloads/` are committed together, even
 when only a board's supporting files changed. The default Actions token's push
 does not start another push workflow.
 
-## Optional contributor email
+## GitHub Actions failure notifications
 
-Disabled by default. Use a team distribution list or maintain an explicit
-recipient list. GitHub does not expose a reliable email address for every
-contributor. Do not put addresses or credentials in the repository.
+In your [personal notification settings](https://github.com/settings/notifications),
+find **Actions**, enable **Email**, and select notifications for failed workflows
+only. No mail server, repository secrets or separate workflow are needed.
 
-In **Settings > Secrets and variables > Actions**, create these **repository
-secrets** under **Secrets**:
-
-| Secret | Value |
-| --- | --- |
-| `SMTP_HOST` | SMTP hostname reachable from GitHub-hosted runners |
-| `SMTP_PORT` | Optional; defaults to `587` with STARTTLS. `465` uses implicit TLS. |
-| `SMTP_USERNAME` | SMTP login |
-| `SMTP_PASSWORD` | SMTP password or provider-issued app password |
-| `SMTP_FROM` | Sender email address authorized by the provider |
-| `BOARD_EMAIL_TO` | Distribution list address or comma-separated email addresses |
-
-Under **Variables**, create the repository variable `BOARD_EMAIL_ENABLED`
-with value `true`. Set it to `false` to disable. Use a mail account permitted
-to send via authenticated SMTP. Restrict repository write access to trusted
-contributors: users who can modify workflows may be able to access secrets.
-
-Run **Generate board list** manually to test. The separate **Board list email**
-workflow on the default branch listens for `workflow_run` events. Keep its
-workflow name filter in sync if you rename **Generate board list**.
-
-| Subject prefix | When |
-| --- | --- |
-| `[STARTED]` | The run enters `in_progress`, not while queued |
-| `[COMPLETED]` | The run succeeds, including when nothing changed |
-| `[ERROR]` | The run finishes unsuccessfully, including cancellation or skipped invalid boards |
-
-Subjects include the repository, branch and run number. Messages link to the
-run logs. Mail delivery is independent of publishing and may be delayed.
-Check **Actions > Board list email** for SMTP errors. If Actions cannot start
-the generation workflow or SMTP fails, an email is not guaranteed.
+This account-wide preference covers [workflow runs you trigger](https://docs.github.com/en/actions/concepts/workflows-and-actions/notifications-for-workflow-runs),
+not every contributor's runs. Each contributor configures their own account.
+GitHub controls email subjects. To check all runs, open **Actions > Generate board list**.
+Skipped invalid boards cause a failure after valid entries are published.
 
 ## Production configuration
 
-Edit the constants at the top of [generate_board_list.py](generate_board_list.py):
+Edit the constants at the top of [generate_board_list.py](scripts/generate_board_list.py):
 
 | Constant | Purpose |
 | --- | --- |
@@ -115,7 +87,7 @@ https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/m
 https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065AB32AEA.zip
 ```
 
-Edit `items.required` in the [schema](board_list.schema.json) to change mandatory
+Edit `items.required` in the [schema](scripts/board_list.schema.json) to change mandatory
 fields. XML must supply `schema_version`, `vendor`, `name`, `version`,
 `display_name`, `device_family` and `device_part`. Images are optional, but
 must reference an existing file beside the XML when supplied. Invalid files
