@@ -4,7 +4,7 @@
   <name>DK-A5E065AB32AEA</name>
   <library>board</library>
   <version>1.0</version>
-  <display_name>Agilex 5 FPGA E-Series 065A Premium Development Kit DK-A5E065AB32AEA</display_name>
+  <display_name>Agilex 5 FPGA E-Series 065A Premium Development Kit DK-A5E065AB32AEA - Test</display_name>
   <device_family>Agilex 5</device_family>
   <device_part>A5ED065AB32AE1V</device_part>
   <product_url>https://www.altera.com/products/devkit/po-3285/agilex-5-fpga-e-series-065a-premium-development-kit</product_url>
