@@ -14,7 +14,7 @@
     "top_entity": "top.v",
     "package_name": "DK-A5E065AB32AEA",
     "package_description": "Agilex 5 FPGA E-Series 065A Premium Development Kit DK-A5E065AB32AEA",
-    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065AB32AEA/agilex-5-fpga-soc-e-series-065a-dev-kit.png",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/DK-A5E065AB32AEA/agilex-5-fpga-soc-e-series-065a-dev-kit.png",
     "board_ip": {
       "ip": [
         {
@@ -110,7 +110,7 @@
         }
       ]
     },
-    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065AB32AEA.zip"
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/downloads/DK-A5E065AB32AEA.zip"
   },
   {
     "schema_version": "1.0",
@@ -127,7 +127,7 @@
     "top_entity": "top.v",
     "package_name": "DK-A5E065BB32AEA",
     "package_description": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA",
-    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065BB32AEA/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/DK-A5E065BB32AEA/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
     "board_ip": {
       "ip": [
         {
@@ -223,7 +223,7 @@
         }
       ]
     },
-    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065BB32AEA.zip"
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/downloads/DK-A5E065BB32AEA.zip"
   },
   {
     "schema_version": "1.0",
@@ -240,7 +240,7 @@
     "top_entity": "top.v",
     "package_name": "DK-A5E065BB32AEA-enablement",
     "package_description": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA with HPS OOBE enabled",
-    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065BB32AEA-enablement/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/DK-A5E065BB32AEA-enablement/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
     "board_ip": {
       "ip": [
         {
@@ -345,7 +345,7 @@
         }
       ]
     },
-    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065BB32AEA-enablement.zip"
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/downloads/DK-A5E065BB32AEA-enablement.zip"
   },
   {
     "schema_version": "1.0",
@@ -362,7 +362,7 @@
     "top_entity": "top.v",
     "package_name": "DK-A5E065BB32AEA-enablement-nextera-vivdio",
     "package_description": "Agilex 5 FPGA E-Series 065B Premium Development Kit DK-A5E065BB32AEA with Nextera 12G SDI Card and HPS OOBE enabled",
-    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/DK-A5E065BB32AEA-enablement-nextera-vivdio/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/DK-A5E065BB32AEA-enablement-nextera-vivdio/agilex-5-fpga-soc-e-series-065b-dev-kit.png",
     "board_ip": {
       "ip": [
         {
@@ -476,7 +476,7 @@
         }
       ]
     },
-    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/DK-A5E065BB32AEA-enablement-nextera-vivdio.zip"
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/downloads/DK-A5E065BB32AEA-enablement-nextera-vivdio.zip"
   },
   {
     "schema_version": "1.0",
@@ -493,7 +493,7 @@
     "top_entity": "top.v",
     "package_name": "MK-A5E065BB32AEA",
     "package_description": "Agilex 5 FPGA and SoC E-Series 065B Modular Development Kit MK-A5E065BB32AEA",
-    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/MK-A5E065BB32AEA/agilex-5-fpga-e-series-modular-carrier-kit.png",
+    "image": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/MK-A5E065BB32AEA/agilex-5-fpga-e-series-modular-carrier-kit.png",
     "board_ip": {
       "ip": [
         {
@@ -579,6 +579,6 @@
         }
       ]
     },
-    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/main/downloads/MK-A5E065BB32AEA.zip"
+    "download_url": "https://raw.githubusercontent.com/altera-fpga-sandbox/board_package/refs/heads/rel/27.1/downloads/MK-A5E065BB32AEA.zip"
   }
 ]
